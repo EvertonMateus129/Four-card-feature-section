@@ -60,7 +60,7 @@ body {
 
 .title-text-regular {
   font-weight: var(--font-weight-light);  
-  margin-bottom: 1.6rem;
+  margin-bottom: 1rem;
 }
 
 .title-text-bold {
@@ -82,7 +82,7 @@ body {
   'supervisor karma        calculator';
 
   align-items: center;
-  gap: 2.4rem;
+  gap: 3.2rem;
 }
 
 .card-container {
@@ -110,8 +110,8 @@ body {
 
 .card-image {
   display: block;
-  width: 7.4rem;
-  height: 7.4rem;
+  width: 6.4rem;
+  height: 6.4rem;
   margin-left: auto;
 }
 
