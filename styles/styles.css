@@ -89,12 +89,9 @@ body {
   width: 100%;
   max-width: 35rem;
   padding: 3.2rem;
-
   background-color: var(--neutral-white);
-
   border-radius: 0.8rem;
   box-shadow: 0 1.5rem 3rem rgba(83, 120, 158, 0.2);
-
   justify-self: center;
 }
 
