@@ -8,11 +8,11 @@
 
   --neutral-grey-500: hsl(234, 12%, 34%);
   --neutral-grey-400: hsl(212, 6%, 44%);
-  --neutral-white: hsl(0, 0%, 100%)
+  --neutral-white: hsl(0, 0%, 100%);
 
-  --font-weight-200: 200;
-  --font-weight-400: 400;
-  --font-weight-600: 600;
+  --font-weight-light: 200;
+  --font-weight-regular: 400;
+  --font-weight-bold: 600;
 }
 
 * {
@@ -21,23 +21,26 @@
     padding: 0;
 }   
 
-body, html {
-    font-size:  62.5%;
+html {
+  font-size:  62.5%;
+}
+
+body {
+    
     font-family: 'Poppins', sans-serif;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
- 
+
 .main-container {
-    max-width: 1440px;
+    max-width: 144rem;
     margin: 0 auto;
-    text-align: center;
     display: flex;
-    align-content: center;
+    align-items: center;
     justify-content: center;
     flex: 1;
-    flex-direction: column;
+    flex-direction: column; 
 }
 
 
@@ -46,27 +49,91 @@ body, html {
   font-size: 1.5rem;
   margin-bottom: 1.6rem;
   max-width: 54rem;
+  text-align: center;
+}
+
+.title {
+  font-size: 3.6rem;
+  color: var(--neutral-grey-500);
+  display: block;
 }
 
 .title-text-regular {
-  font-weight: var(--font-weight-200);
-  display: block;
-  font-size: 3.6rem;
+  font-weight: var(--font-weight-200);  
   margin-bottom: 1.6rem;
-  color: var(--neutral-grey-500);
 }
 
 .title-text-bold {
   font-size: 3.6rem;
   margin-bottom: 1.6rem;
-  display: block;
-  color: var(--neutral-grey-500);
+  
 }
 
 .title-description {
   font-size: 1.5rem;
   color: var(--neutral-grey-400);
-  
 }
 
+.card-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-areas:
+  'supervisor team-builder calculator'
+  'supervisor karma        calculator';
 
+  align-items: center;
+  gap: 2.4rem;
+}
+
+.card-container {
+  width: 100%;
+  max-width: 35rem;
+  padding: 3.2rem;
+
+  background-color: var(--neutral-white);
+
+  border-radius: 0.8rem;
+  box-shadow: 0 1.5rem 3rem rgba(83, 120, 158, 0.2);
+
+  justify-self: center;
+}
+
+.card-title {
+  font-size: 2rem;
+  margin-bottom: 0.6rem;
+  color: var(--neutral-grey-500);
+}
+
+.card-description {
+  font-size: 1.3rem;
+  color: var(--neutral-grey-400);
+  font-weight: var(--font-weight-regular);
+  margin-bottom: 3.2rem;
+}
+
+.card-image {
+  display: block;
+  width: 7.4rem;
+  height: 7.4rem;
+  margin-left: auto;
+}
+
+.card-1 {
+  grid-area: supervisor;
+  border-top: 0.4rem solid var(--primary-color-cyan);
+}
+
+.card-2 {
+  grid-area: team-builder;
+  border-top: 0.4rem solid var(--primary-color-red); 
+}
+
+.card-3 {
+  grid-area: karma;
+  border-top: 0.4rem solid var(--primary-color-orange);
+}
+
+.card-4 {
+  grid-area: calculator;
+  border-top: 0.4rem solid var(--primary-color-blue);
+}

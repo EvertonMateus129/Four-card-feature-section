@@ -15,10 +15,9 @@
 
     <title>Frontend Mentor | Four card feature section</title>
 
-    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
     <style>
       .attribution {
-        font-size: 0.6875rem;
+        font-size: 1.2rem;
         text-align: center;
       }
       .attribution a {
@@ -28,41 +27,45 @@
   </head>
   <body>
     <main class="main-container">
-      <div class="title-container">
-        <span class="title-text-regular">Reliable, efficient delivery</span>
-        <strong class="title-text-bold">Powered by Technology</strong>
-        
-        <p class="title-description">
-          Our Artificial Intelligence powered tools use millions of project data
-          points to ensure that your project is successful
-        </p>
+      <section class="title-section">
+        <div class="title-container">
+          <h2 class="title title-text-regular">Reliable, efficient delivery</h2>
+          <h1 class="title title-text-bold">Powered by Technology</h1>
+
+          <p class="title-description">
+            Our Artificial Intelligence powered tools use millions of project
+            data points to ensure that your project is successful
+          </p>
+        </div>
+      </section>
+
+      <section class="card-section">
+      <div class="card-container card-1">
+        <h3 class="card-title">Supervisor</h3>
+        <p class="card-description">Monitors activity to identify project roadblocks</p>
+        <img src="./images/icon-supervisor.svg" alt="Supervisor" class="card-image" />
       </div>
 
-      <div class="card-container container-3">
-        <strong>Supervisor</strong>
-        <p>Monitors activity to identify project roadblocks</p>
-        <img src="./images/icon-supervisor.svg" alt="Supervisor" />
-      </div>
-
-      <div class="card-container container-4">
-        <strong>Team Builder</strong>
-        <p>
+      <div class="card-container card-2">
+        <h3 class="card-title">Team Builder</h3>
+        <p class="card-description">
           Scans our talent network to create the optimal team for your project
         </p>
-        <img src="./images/icon-team-builder.svg" alt="Team Builder" />
+        <img src="./images/icon-team-builder.svg" alt="Team Builder" class="card-image" />
       </div>
 
-      <div class="card-container container-5">
-        <strong>Karma</strong>
-        <p>Regularly evaluates our talent to ensure quality</p>
-        <img src="./images/icon-karma.svg" alt="Karma" />
+      <div class="card-container card-3">
+        <h3 class="card-title">Karma</h3>
+        <p class="card-description">Regularly evaluates our talent to ensure quality</p>
+        <img src="./images/icon-karma.svg" alt="Karma" class="card-image" />
       </div>
 
-      <div class="card-container container-6">
-        <strong>Calculator</strong>
-        <p>Uses data from past projects to provide better delivery estimates</p>
-        <img src="./images/icon-calculator.svg" alt="Calculator" />
+      <div class="card-container card-4">
+        <h3 class="card-title">Calculator</h3>
+        <p class="card-description">Uses data from past projects to provide better delivery estimates</p>
+        <img src="./images/icon-calculator.svg" alt="Calculator" class="card-image" />
       </div>
+    </section>
     </main>
 
     <footer class="attribution">
